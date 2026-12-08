@@ -1,0 +1,3 @@
+A GitHub repository stores project files and their history.
+A branch lets me work on changes without affecting main.
+A pull request lets changes be reviewed before merging them.
